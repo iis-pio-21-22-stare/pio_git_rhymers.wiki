@@ -8,4 +8,4 @@
 
 5. Dodaj prowadzącego jako reviewer'a Pull Requesta.
 
-6. Zgłoś rozwiązanie wysyłając maila do prowadzącego z adresem PR-a, odpowiedziami na pytania i diagramami.
+6. Zgłoś rozwiązanie poprzez dodanie na WIKAMP wpisu z datą oddania i adresem PR-a, odpowiedziami na pytania i diagramami.
